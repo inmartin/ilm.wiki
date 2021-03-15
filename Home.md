@@ -13,5 +13,8 @@ tags:
 - Oracle
 LocalizationGroup: Connect to data
 ---
+
 # Connect to an Oracle database with ...
-To connect to an Oracle 
+To connect to an Oracle
+
+
